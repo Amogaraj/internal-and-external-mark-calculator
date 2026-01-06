@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Internal Marks Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-card">
+        <h2>Internal Marks Calculator</h2>
+
+        <div class="field">
+            <label>CIA-1 Marks (out of 100)</label>
+            <input type="number" id="cia1">
+        </div>
+
+        <div class="field">
+            <label>CIA-2 Marks (out of 100)</label>
+            <input type="number" id="cia2">
+        </div>
+
+        <div class="field">
+            <label>Assignment-1 Marks (out of 100)</label>
+            <input type="number" id="assign1">
+        </div>
+
+        <div class="field">
+            <label>Assignment-2 Marks (out of 100)</label>
+            <input type="number" id="assign2">
+        </div>
+
+        <div class="field">
+            <label>Assumed Mark (out of 100)</label>
+            <input type="number" id="assumed">
+        </div>
+
+        <button onclick="calculateInternalMarks()">Calculate</button>
+
+        <div class="error" id="errorMsg"></div>
+
+        <div class="results">
+            <p id="internal200"></p>
+            <p id="internal40"></p>
+            <p id="assumed60"></p>
+            <p id="finalScore"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
